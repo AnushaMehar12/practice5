@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100vw;
+        height: 100vh;
+    }
+
+    #mainheading {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(105, 219, 250);
+        color: white;
+        font-size: 22px;
+        height: 60px;
+    }
+
+    .container img {
+        position: relative;
+        top: 50px;
+    }
+
+    .container2 {
+        display: flex;
+        gap: 15rem;
+        justify-content: center;
+    }
+    #id2 {
+        position: relative;
+        top: 30px;
+        gap: 1rem;
+        display: flex;
+        flex-wrap: nowrap;
+        border: 2px solid rgb(202, 200, 200);
+        border-radius: 20px;
+        padding: 12px 18px;
+        align-self: center;
+        box-shadow: rgba(60, 64, 67, 0.25) 0px 1px 3px;
+    }
+
+    #id3 {
+        position: relative;
+        top: 70px;
+        font-size: 20px;
+        font-weight: bolder;
+    }
+
+    .container3 {
+        position: relative;
+        top: 70px;
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .container3 select {
+        border: 1px solid rgb(202, 200, 200);
+        border-radius: 20px;
+        padding: 15px;
+    }
+
+    #line-border {
+        border: 1px solid rgb(202, 200, 200);
+        margin-top: 100px;
+    }
+
+    #id4 {
+        font-size: 25px;
+        padding-top: 25px;
+        padding-left: 240px;
+        padding-bottom: 30px;
+        font-weight: 500;
+        color: rgb(0, 0, 0);
+    }
+
+    /* picture section */
+    .container4 {
+        overflow: hidden;
+        display: grid;
+        grid-template-rows: repeat(3, 300px);
+        grid-template-columns: repeat(4, 1fr);
+        padding: 20px;
+        width: 1000px;
+        gap: 2rem;
+        margin: 0 auto;
+        position: relative;
+    }
+
+    .container4 div {
+        display: flex;
+        justify-content: end;
+        flex-direction: column;
+        overflow: hidden;
+        background-size: cover;
+        border-radius: 12px;
+        color: white;
+        padding-left: 10px;
+        padding-bottom: 16px;
+        row-gap: 3px;
+        border: 2px solid rgb(100, 83, 83);
+        box-shadow: 1px 1px 10px 3px rgba(0, 0, 0, 0.5);
+        transition: all 0.8s;
+    }
+
+    .container4 div:hover {
+        transform: scale(0.95);
+    }
+
+    .item1 {
+        background-image: url(img2.jpg);
+    }
+
+    .item2 {
+        background-image: url(img3.webp);
+    }
+
+    .item3 {
+        background-image: url(img4.webp);
+    }
+
+    .item4 {
+        background-image: url(img5.jpg);
+    }
+
+    .item5 {
+        background-image: url(img6.jpg);
+    }
+
+    .item6 {
+        background-image: url(img7.webp);
+    }
+
+    .item7 {
+        background-image: url(img8.jpg);
+    }
+
+    .item8 {
+        background-image: url(img9.jpg);
+    }
+
+    .item9 {
+        background-image: url(img10.jpg);
+    }
+
+    .item10 {
+        background-image: url(img11.webp);
+    }
+
+    .item11 {
+        background-image: url(img12.jpg);
+    }
+
+    .item12 {
+        background-image: url(img13.webp);
+    }
+
+    footer div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #333;
+        color: #fff;
+        font-size: 25px;
+        padding: 7px;
+        margin: 0;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <h1 id="mainheading">Enjoy 0% Fees On all Sevices</h1>
+        <div class="container2">
+            <div><img src="img1.png" alt="img"></div>
+            <div id="id2">
+                <p>Abbottabad</p>
+                <p>Boys</p>
+                <p>2-Seater</p>
+                <p><i class="fa-solid fa-magnifying-glass"></i></p>
+            </div>
+            <div id="id3">
+                <span>Become a Host</span>
+            </div>
+        </div>
+        <div class="container3">
+            <select name="prices" id="selector1">
+                <option>price</option>
+            </select>
+            <select name="university" id="selector2">
+                <option>Nearest University</option>
+            </select>
+
+            <p style="border: 1px solid rgb(202, 200, 200); border-radius: 25px; padding: 15px; width: fit-content;">Wifi</p>
+            <p style="border: 1px solid rgb(202, 200, 200); border-radius: 25px; padding: 15px; width: fit-content;">Air Conditioning</p>
+            <p style="border: 1px solid rgb(202, 200, 200); border-radius: 25px; padding: 15px; width: fit-content;">Kitchen</p>
+            <p style="border: 1px solid rgb(202, 200, 200); border-radius: 25px; padding: 15px; width: fit-content;">Washer</p>
+            <p style="border: 1px solid rgb(202, 200, 200); border-radius: 25px; padding: 15px; width: fit-content;">Iron</p>
+            <p style="border: 1px solid rgb(202, 200, 200); border-radius: 25px; padding: 15px; width: fit-content;">Free Parking</p>
+            <p style="border: 1px solid rgb(202, 200, 200); border-radius: 25px; padding: 15px; width: fit-content;">Hot Water</p>
+            <p style="border: 1px solid rgb(202, 200, 200); border-radius: 25px; padding: 15px; width: fit-content;">UPS</p>
+        </div>
+        <div id="line-border"></div>
+        <div id="id4">
+            <p>200+ Stays in Abbottabad</p>
+        </div>
+        <!-- pictures section-->
+        <div class="container4">
+            <div class="item1">
+                <h1>17,000/Head</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, numquam.</p>
+            </div>
+            <div class="item2">
+                <h1>17,000/Head</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, numquam.</p>
+            </div>
+            <div class="item3">
+                <h1>17,000/Head</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, numquam.</p>
+            </div>
+            <div class="item4">
+                <h1>17,000/Head</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, numquam.</p>
+            </div>
+            <div class="item5">
+                <h1>17,000/Head</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, numquam.</p>
+            </div>
+            <div class="item6">
+                <h1>17,000/Head</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, numquam.</p>
+            </div>
+            <div class="item7">
+                <h1>17,000/Head</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, numquam.</p>
+            </div>
+            <div class="item8">
+                <h1>17,000/Head</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, numquam.</p>
+            </div>
+            <div class="item9">
+                <h1>17,000/Head</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, numquam.</p>
+            </div>
+            <div class="item10">
+                <h1>17,000/Head</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, numquam.</p>
+            </div>
+            <div class="item11">
+                <h1>17,000/Head</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, numquam.</p>
+            </div>
+            <div class="item12">
+                <h1>17,000/Head</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, numquam.</p>
+            </div>
+        </div>
+        <footer>
+            <div>
+                <p> &copy; 2025.... All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
